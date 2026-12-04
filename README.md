@@ -300,6 +300,7 @@ Funcionalidades:
 
 ➡️ [Ver projeto no GitHub](https://github.com/marcioaugustomazzochi/lifecycle-iam)
 
+---
 ## **Aviso Ético**
 
 Todos os projetos são realizados exclusivamente em ambientes controlados e autorizados, com finalidade educacional.
