@@ -299,7 +299,6 @@ Funcionalidades:
 - 🗄️ Persistência de dados utilizando SQLite.
 
 ➡️ [Ver projeto no GitHub](https://github.com/marcioaugustomazzochi/lifecycle-iam)
-➡️ [Ver projeto no GitHub](https://github.com/marcioaugustomazzochi/lifecycle-iam)
 
 ---
 
