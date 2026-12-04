@@ -301,10 +301,10 @@ Funcionalidades:
 ➡️ [Ver projeto no GitHub](https://github.com/marcioaugustomazzochi/lifecycle-iam)
 
 ---
-## **Aviso Ético**
-Todos os projetos são realizados exclusivamente em ambientes controlados e autorizados, com finalidade educacional. Nenhuma técnica deve ser aplicada em ambientes reais sem permissão formal.
 
----
+## **Aviso Ético**
+
+Todos os projetos são realizados exclusivamente em ambientes controlados e autorizados, com finalidade educacional.
 
 ## **Contato**
 - LinkedIn: [Marcio Augusto Mazzochi](https://www.linkedin.com/in/marcio-augusto-mazzochi-204135215/)  
