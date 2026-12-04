@@ -32,6 +32,7 @@
   - [Laboratório de Phishing Educativo](#-laboratório-de-phishing-educativo)
   - [Projeto de Backup e Restauração](#-projeto-de-backup-e-restauração)
   - [DSA AI Coder — Assistente Pessoal de Programação Python](#-dsa-ai-coder--assistente-pessoal-de-programação-python)
+  - [LifeCycle IAM — Gestão do Ciclo de Vida de Identidades](#-lifecycle-iam--gestão-do-ciclo-de-vida-de-identidades)
   - [Aviso Ético](#aviso-ético)
 
 ---
@@ -273,6 +274,31 @@ Funcionalidades:
 ➡️ Ver projeto no GitHub: https://github.com/marcioaugustomazzochi/dsa-assistente
 
 ➡️ Acessar aplicação: https://dsa-assistente-bjdycprgig4hauxwna9gth.streamlit.app/
+
+---
+
+### 🔹 LifeCycle IAM — Gestão do Ciclo de Vida de Identidades
+
+![Python](https://img.shields.io/badge/Python-3-blue?logo=python)
+![SQLite](https://img.shields.io/badge/Database-SQLite-blue?logo=sqlite)
+![IAM](https://img.shields.io/badge/Security-IAM-green)
+![RBAC](https://img.shields.io/badge/Access_Control-RBAC-purple)
+![Audit](https://img.shields.io/badge/Audit-Traceability-orange)
+
+**Descrição:** Sistema desenvolvido em Python para simular o gerenciamento do ciclo de vida de identidades e acessos em um ambiente organizacional, contemplando admissão (Joiner), movimentação (Mover) e desligamento (Leaver), autenticação de operadores, controle de acesso RBAC e auditoria.
+
+**Funcionalidades:**
+
+- 👥 Gerenciamento de usuários e contas de acesso.
+- 🔐 Autenticação com proteção de senhas utilizando PBKDF2-HMAC-SHA256.
+- 🔄 Gestão de admissão, movimentação e desligamento de colaboradores.
+- 🛡️ Controle de acesso baseado em funções (RBAC).
+- 🔑 Atribuição e revogação de perfis e permissões.
+- 🚫 Desativação administrativa de usuários com proteção do último Administrador ativo.
+- 📝 Registro de operações e identificação dos responsáveis na auditoria.
+- 🗄️ Persistência de dados utilizando SQLite.
+
+➡️ [Ver projeto no GitHub](https://github.com/marcioaugustomazzochi/lifecycle-iam)
 
 ---
 
