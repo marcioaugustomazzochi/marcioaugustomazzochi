@@ -306,6 +306,8 @@ Funcionalidades:
 
 Todos os projetos são realizados exclusivamente em ambientes controlados e autorizados, com finalidade educacional.
 
+---
+
 ## **Contato**
 - LinkedIn: [Marcio Augusto Mazzochi](https://www.linkedin.com/in/marcio-augusto-mazzochi-204135215/)  
 - E-mail: marciomazzochi@gmail.com  
